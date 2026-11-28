@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CMP4509: lokal checkpoint ve QUICK deneme çıktıları
+.ckpt/
+results/e6_cifarnet_quick/
