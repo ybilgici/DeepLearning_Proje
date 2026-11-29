@@ -1,0 +1,19 @@
+{
+  "iters": 80000,
+  "adam": {
+    "lr": 0.0003,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "last_window_mb_loss": 0.3988161087036133
+  },
+  "amsgrad": {
+    "lr": 0.0003,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "last_window_mb_loss": 0.3881523013114929
+  },
+  "gpu": "Tesla T4",
+  "iters_per_sec": 54.0,
+  "commit": "95cccc1",
+  "quick": false
+}
